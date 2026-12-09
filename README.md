@@ -1,87 +1,75 @@
 # MT-PhishingBench
 
-A Korean voice-phishing **multi-turn dialogue benchmark dataset**. It synthesizes realistic
-conversations between a persistent attacker and a victim who reacts in stages
-(resistance → persuasion → compliance/refusal), grounded in the official financial-authority
-fraud-type taxonomy (T1–T9) and real-world data (FSS).
+MT-PhishingBench is a Korean–English benchmark for turn-level evaluation of conversational
+financial phishing. It covers detection, hierarchical fraud-type classification, stage and
+persuasion technique recognition, and intervention timing.
 
-> 🎓 For academic benchmarking. All conversations are **synthetic** and intended **solely for
-> detection/defense research**.
+> For detection and defense research only.
 
-## Dataset (single-file usage)
+## Dataset
+
+The phishing files contain simulated dialogues and transcripts of real calls from Korea’s
+Financial Supervisory Service (FSS). AI Hub financial consultations and simulated everyday dialogues are distributed
+separately.
+
 - **[`dataset/MT-PhishingBench.jsonl`](dataset/MT-PhishingBench.jsonl)** — one line = one
   conversation (standard loading format)
-- **[`dataset/MT-PhishingBench.json`](dataset/MT-PhishingBench.json)** — combined file with
-  metadata + schema + full data (human-readable)
+- **[`dataset/MT-PhishingBench.json`](dataset/MT-PhishingBench.json)** — the same conversations with metadata and schema
 
 | Item | Value |
 |---|---|
-| Total conversations (positive file) | **2,170** (2,000 synthetic + 170 real FSS transcripts; 141 after excluding conversations of ≤3 turns) |
-| Split | train 1,738 / test 432 (stratified 80/20) |
+| Phishing file | **2,170** (2,000 simulated and 170 real FSS transcripts) |
+| Phishing file split | 1,738 train / 432 test |
 | Fraud type | T1 527 · T3 481 · T5 402 · T4 241 · T2 187 · T7 162 · FSS 170 |
-| Average turns | 17.1 (multiple rounds of resistance–rebuttal–compliance; attacker:victim utterance-length ratio ≈7:1) |
-| Labels | per-utterance stage, persuasion technique, intervention_point + per-conversation fraud type, outcome, persona |
-| Label quality | structural validation 10/10; independent sample (36 cases) stage 95.9% · technique 95.5% · outcome 100% · intervention point 88.9% |
-| Outcome distribution | success 781 · terminated early 638 · attempt failed 581 |
+| Mean turns per simulated phishing dialogue | 17.1 |
+| Simulated phishing labels | Per turn — stage, persuasion techniques, intervention point. Per dialogue — fraud type, outcome, persona. |
+| Simulated phishing label review (36 dialogues) | Stage 95.9% · Techniques 95.5% · Outcome 100% · Intervention point 88.9% |
+| Simulated phishing outcomes | success 781 · terminated early 638 · attempt failed 581 |
 
-⚠️ `MT-PhishingBench.json/.jsonl` are **positive (phishing)-only** files. The **negative
-(normal)** class exists as separate files — 1,000 everyday-conversation dialogues + 2,170
-consultation-call dialogues — and the paper's evaluation snapshot reports the combined total
-of **5,310** conversations (2,141 phishing + 3,169 normal, after excluding ≤3-turn
-conversations). Details: [dataset/README_en.md](dataset/README_en.md).
+The two normal subsets contain 2,170 financial consultations and 1,000 everyday dialogues.
+Of 5,340 conversations per language, **5,310** have at least four turns (2,141 phishing and
+3,169 normal). The training split has 4,270 conversations. The **1,040 test conversations**
+contain 22,901 turns. See the [dataset guide](dataset/README.md).
 
-## Methodological Grounding (summary — see [docs/REFERENCES_en.md](docs/REFERENCES_en.md) for detail)
+## Methodological Grounding
+
 | Axis | Grounding |
 |---|---|
-| Fraud-type taxonomy T1–T9 | Official classification by the Korean financial authority (FSI contribution) |
+| Fraud-type taxonomy T1–T9 | Korean financial fraud taxonomy (ASAP) |
 | Progression stage (contact→deception→compliance→extraction) | Crime Script Analysis (Cornish 1994) + scam compliance (Whitty 2013) |
 | Persuasion techniques (authority, urgency, fear, isolation, rapport-building, compliance-inducing, social proof) | Cialdini / Stajano-Wilson (CACM 2011) / Ferreira et al. (2015) |
 | Synthesis methods | Self-Instruct · SODA · CAMEL · Generative Agents · Generator-Critic |
-| Generation/labeling models | Dialogue generation: Claude Opus 4.8 (multi-agent roleplay) · Labeling/verification: Claude Sonnet 5 |
+| Models | Claude Opus 4.8 (phishing simulation) · Claude Sonnet 5 (everyday dialogue generation) · `gpt-5.6-sol` (independent review, as reported in the paper) |
 | Personas | Nemotron-Personas-Korea (CC BY 4.0) |
 | Evaluation/documentation | G-Eval · Datasheets for Datasets |
 
-Compared with prior work (KorCCVi: single-utterance binary classification / TeleAntiFraud-28k:
-Chinese, audio / Fraud-R1 · PreScam · ScriptMind: multi-turn but missing some of online-prefix
-evaluation, hierarchical typing, or intervention timing / FinBen · FSKU · FinRED:
-finance-specific benchmarks that are neither conversational nor fraud-specific),
-MT-PhishingBench is the only resource that simultaneously satisfies **Korean + multi-turn +
-online-prefix evaluation + T1–T9 multi-label typing + utterance-level dynamics +
-intervention-timing evaluation**. Details: [docs/REFERENCES_en.md](docs/REFERENCES_en.md).
+Task 2 assigns each simulated phishing dialogue to one of 59 leaf classes under T1–T5 and T7.
+T6, T8 and T9 are auxiliary tags.
+See the [methodology](docs/METHODOLOGY.md) and [references](docs/REFERENCES.md).
 
-> A separate paper describing this dataset exists: "Beyond Detection Task: A Turn-Level
-> Benchmark for Fraud Scenario-Aware Understanding and Timely Intervention in Financial Live
-> Chat Phishing Conversations" (submitted to ICAIF '26, currently under anonymous review).
+**Paper** — *Beyond Detection: A Turn-Level Benchmark for LLM Understanding of Conversational Financial Phishing*
 
 ## Repository Structure
 ```
-dataset/                      # ★ Integrated benchmark (MT-PhishingBench.json/.jsonl) + datasheet
+dataset/                      # Phishing, consultation and everyday dialogue files in Korean and English
 knowledge_base/               # [A] T1–T9 ontology · persuasion techniques · progression stages
 data_pipeline/
-  fss_voice/                  # FSS real phishing audio collection/transcription (170 conversations) + real-data statistics
+  fss_voice/                  # FSS post text and audio transcription (170 dialogues)
   personas/                   # 750 Nemotron vulnerability-group personas
   generation/                 # design matrix (2,000 cells) · synthesis · label verification · report generation
-prompts/                      # Expert-context prompts used for the paper's §5.3 evaluation (RQ2)
-docs/                         # METHODOLOGY.md · REFERENCES.md · comprehensive report PDF (1,630p)
+prompts/                      # Expert guidance for RQ2
+docs/                         # METHODOLOGY.md · REFERENCES.md · dataset report
 ```
 
-## Pipeline (reproduction)
+## Dataset Construction
 ```
 [A] Knowledge base (T1–T9 · stages · techniques) + real-data grounding (170 FSS transcripts + statistics)
 [B] Personas (750 = 5 vulnerability groups × 150) → design matrix (2,000 cells: type × persona × outcome × difficulty × channel)
 [C][D] Multi-agent synthesis (Claude Opus 4.8 · domain-knowledge prompting · meta-awareness blocking · outcome control)
-[E] Label verification (Claude Sonnet 5; full structural pass + 36-case independent sample)
-[F] Merge normal-call classes (1,000 everyday + 2,170 consultation) → 5,310-conversation evaluation snapshot · release
+[E] Label validation: structural checks (2,000 dialogues), independent LLM review (36), human annotation (30)
+[F] Combine the three files per language and retain dialogues with at least four turns
 ```
 
-## Progress
-- ✅ Knowledge base · 170 FSS real-data transcripts (141 reflected in the evaluation snapshot after ≤3-turn exclusion) · 750 personas · 2,000-cell design matrix
-- ✅ **2,000** synthetic conversations · label verification (95%+) · positive-class benchmark integrated
-- ✅ Negative (normal) subsets built: 1,000 everyday-conversation + 2,170 consultation-call dialogues (the paper's evaluation is based on the combined snapshot of 5,310)
-- ⬜ Physical merge of negative data into a single `MT-PhishingBench.json/.jsonl` file · baseline expansion
-
 ## Ethics
-Entirely based on synthetic/public data, intended solely for detection/defense research. Real
-phishing content is grounded only in publicly released FSS transcript text (videos are not
-redistributed). Text-only, de-identified. Clearly distinguished from attack-feasibility
-research (e.g., ViKing). Details: [docs/METHODOLOGY_en.md](docs/METHODOLOGY_en.md) §Ethics.
+The release contains text only. Financial consultations have personal information masked.
+FSS recordings are excluded. See [Ethics and Documentation](docs/METHODOLOGY.md#11-ethics-and-documentation).

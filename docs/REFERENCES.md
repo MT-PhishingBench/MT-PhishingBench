@@ -16,7 +16,7 @@ datasets/resources · **G** related benchmarks/defense systems
 
 | Design decision | Grounding literature | Category |
 |---|---|---|
-| Fraud-type label system (T1–T9) | Official classification by the Korean financial authority (provided by FSI) — *a research-team contribution, not a citation* | — |
+| Fraud-type label system (T1–T9) | Korean financial fraud taxonomy (ASAP) | — |
 | Call progression stage (contact→deception→compliance→extraction) | Cornish (1994) Crime Script Analysis | A |
 | Victim compliance/resistance dynamics | Whitty (2013) scam compliance model | A |
 | Utterance persuasion-technique labels (authority, urgency, fear, isolation, rapport-building, compliance-inducing, social proof) | Cialdini; Stajano & Wilson (2011); Ferreira et al. (2015) | A |
@@ -34,12 +34,12 @@ datasets/resources · **G** related benchmarks/defense systems
 | negative (normal, everyday-conversation) speech-act/function classification | Sacks, Schegloff & Jefferson (1974); Goldsmith (1996); Jumanto (2017); Brown & Yule (1983) | A |
 | negative (normal, everyday-conversation) decision to regenerate topic seeds (not substitute the original text) | Daft & Lengel (1986) Media Richness Theory | A |
 | negative (normal, everyday-conversation) persona grounding | NVIDIA Nemotron-Personas-Korea | F |
-| negative (normal, consultation-call) real-data grounding | AIHub call-center/consultation data | F |
+| Financial consultations | AI Hub Financial-Domain Customer Consultation | F |
 | Domain-knowledge prompting > generic CoT | Sim & Kim (2025) | C |
 | Direct comparator (Korean single-utterance classification vs. our multi-turn approach) | KorCCVi family | C/F |
 | Ethics distinction (defensive use vs. attack-feasibility research) | ViKing; Heiding & Lermen (2025) | D |
-| Differentiation from finance-specific benchmarks (lacking conversational/turn-level modeling) | FinBen; FSKU; FinRED; ConvFinQA | G |
-| Differentiation from multi-turn scam/safety benchmarks (lacking online prefix, hierarchical typing, intervention timing) | Fraud-R1; PreScam; Script-Mind | G |
+| Finance-specific benchmarks | FinBen, FSKU, FFinRED, ConvFinQA | G |
+| Multi-turn scam and safety benchmarks | Fraud-R1, PreScam, SCRIPTMIND | G |
 | Differentiation from defensive simulation systems (lacking a standardized prefix protocol) | SE-VSim/SE-OmniGuard; scambaiting systems (Puppeteer, etc.) | G |
 | positive dialogue generation model | Anthropic Claude Opus 4.8 | F |
 
@@ -90,9 +90,8 @@ datasets/resources · **G** related benchmarks/defense systems
 - **Sim & Kim (2025).** *Detecting Voice Phishing with Precision: Fine-Tuning Small Language Models.* ✱arXiv:2506.06180. — **domain-knowledge prompting > CoT**.
 - **(2025).** *Talking Like a Phisher: LLM-Based Attacks on Voice Phishing Classifiers.* ✱arXiv:2507.16291. — synthetic evasion → basis for **the need for external validation**.
 
-> Differentiation: the KorCCVi family centers on **real transcripts, single utterances, and
-> binary classification**. This benchmark is **multi-turn + T1–T9 multi-label + stage/technique
-> utterance labels + personas + defense evaluation**.
+KorCCVi focuses on single-utterance binary classification. MT-PhishingBench evaluates
+multi-turn detection, hierarchical fraud typing, stage and technique recognition, and intervention timing.
 
 ## D. AI-Based Voice-Phishing Attack Research (Motivation/Ethics Comparators)
 - **Figueiredo et al. (2024).** *On the Feasibility of Fully AI-automated Vishing Attacks* (ViKing). ✱arXiv:2409.13793.
@@ -100,37 +99,34 @@ datasets/resources · **G** related benchmarks/defense systems
 - **Toapanta, Rivadeneira, Tipantuña, Guamán (2024).** *AI-Driven Vishing Attacks: A Practical Approach.* MDPI Engineering Proceedings, 77(1):15.
 - **Heiding & Lermen (2025).** *Can AI Models be Jailbroken to Phish Elderly Victims? An End-to-End Evaluation.* ✱arXiv:2511.11759 (AAAI AI Governance Workshop).
 
-> Distinction: these are studies of *attack feasibility against real human targets using
-> voice (TTS)*. Our work is **defense-side, text-only, entirely synthetic, with no real
-> targets** — intended use is restricted to detection/defense (§Ethics).
+MT-PhishingBench evaluates text-based detection and intervention using real and simulated dialogues.
 
 ## E. Evaluation and Documentation
 - **Liu, Y. et al. (2023).** *G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment.* EMNLP 2023.
 - **Gebru, T. et al. (2021).** *Datasheets for Datasets.* Communications of the ACM, 64(12).
 
 ## F. Domain Datasets and Resources
-- **TeleAntiFraud-28k (2025).** *An Audio-Text Slow-Thinking Dataset for Telecom Fraud Detection.* ✱arXiv:2503.24115. — Chinese, audio. A precedent for `<think>` reasoning labels (contrasted with our reasoning/stage labels).
-- **NVIDIA (2026).** *Nemotron-Personas-Korea* (CC BY 4.0). — Victim persona pool; the same pool is also used for the negative (normal, everyday-conversation) subset's persona grounding.
-- **Financial Supervisory Service Voice-Phishing Experience Center, "This is the Voice."** — Real phishing audio (public), used for grounding and register anchoring.
-- **AIHub call-center/consultation data.** — Source of the negative (normal, consultation-call) class (built independently by a separate team member, `normal_conversations.json`).
-- **AIHub Korean SNS multi-turn dialogue data (012), everyday text dialogue data by topic (020).** — Source of the negative (normal, everyday-conversation) subset's topic/register seeds.
+- **TeleAntiFraud-28k (2025).** *An Audio-Text Slow-Thinking Dataset for Telecom Fraud Detection.* ✱arXiv:2503.24115. — Chinese, audio.
+- NVIDIA. [Nemotron-Personas-Korea](https://huggingface.co/datasets/nvidia/Nemotron-Personas-Korea) (CC BY 4.0) — personas for simulated phishing and everyday dialogues.
+- Financial Supervisory Service. [This Is the Voice](https://www.fss.or.kr/fss/bbs/B0000203/list.do?menuNo=200686) — phishing transcripts from post text and audio.
+- AI Hub. [Financial-Domain Customer Consultation](https://www.aihub.or.kr/aihubdata/data/view.do?aihubDataSe=data&dataSetSn=71926) — banking, insurance and securities consultations.
+- AI Hub. [Korean SNS Multi-Turn Dialogue](https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=data&dataSetSn=71694) and [Everyday Text Dialogue by Topic](https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=data&dataSetSn=543) — topics and language registers for simulated everyday dialogues.
 - **Anthropic. Claude Opus 4.8.** — positive (phishing) dialogue generation model (multi-agent roleplay).
-- **Anthropic. Claude Sonnet 5 API** (docs.claude.com). — positive labeling/verification model and the negative (normal, everyday-conversation) subset's generation/QC model.
+- Anthropic. *Claude Sonnet 5.* — generation and quality control of simulated everyday dialogues.
 
 ### Supplementary (Domestic/Secondary Citations)
 - Choi, K. & Kim, M. (2015). *A Study on the Progression Process of Korean Voice-Phishing Crime.* Korean Police Studies Review. — a supplementary Korean application case of Cornish's crime script.
 
 ## G. Related Benchmarks and Defense Systems (Related-Work Supplement)
-> Summarizes the paper's §2.1 (finance-specific benchmarks), §2.3 (multi-turn scam
-> benchmarks), and §2.4 (defensive simulation systems). See METHODOLOGY_en.md §1.1b for how
-> this benchmark differs from these three lines of work.
+See [Methodology](METHODOLOGY.md) §1.1b for the comparison.
+
 - **Xie, Q. et al. (2024).** *FinBen: A Holistic Financial Benchmark for Large Language Models.* NeurIPS Datasets and Benchmarks Track.
 - **Lee, J. et al. (2026).** *FSKU: A Practical Question-Answering Benchmark for Real-world Financial Security Knowledge Understanding in LLMs.* ACM Web Conference.
-- **Kim, C. et al. (2026).** *FinRED: An Expert-guided Red-teaming Benchmark for Financial LLM Safety.* Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining.
+- Kim, C. et al. (2026). *FFinRED: An Expert-Guided Benchmark Generation and Evaluation Framework for Financial LLM Red-Teaming.* [arXiv:2606.19887v1](https://arxiv.org/abs/2606.19887v1).
 - **Chen, Z. et al. (2022).** *ConvFinQA: Exploring the Chain of Numerical Reasoning in Conversational Finance Question Answering.* EMNLP 2022.
 - **Yang, S. et al. (2025).** *Fraud-R1: A Multi-Round Benchmark for Assessing the Robustness of LLM Against Augmented Fraud and Phishing Inducements.* ACL 2025.
-- **Sun, W. et al. (2023).** *PreScam: A Benchmark for Predicting Scam Progression from Early Conversations.* COLM.
-- **Kim, H. et al. (2026).** *Script-Mind: A Korean-Centric LLM-based Framework for Smishing Detection and Explanation Generation.* EACL Industry Track.
+- Sun, W. et al. (2026). *PreScam: A Benchmark for Predicting Scam Progression from Early Conversations.* [arXiv:2605.12243](https://arxiv.org/abs/2605.12243).
+- Kim, H., Kim, C., Shin, S., and Kang, J. (2026). *SCRIPTMIND: Crime Script Inference and Cognitive Evaluation for LLM-based Social Engineering Scam Detection System.* [EACL Industry Track](https://aclanthology.org/2026.eacl-industry.2/), 11–38.
 - **Lee, Y. & Han, D. (2026).** *An Explainable Agentic System for Detection of Conversational Scams with Summary-Based Memory.* arXiv:2607.11707. — SE-VSim/SE-OmniGuard.
 - **Siadati, H. et al. (2025).** *Evaluation of an LLM-assisted Scambaiting System.* APWG Symposium on Electronic Crime Research (eCrime).
 - **Hossain, I. et al. (2025).** *AI-in-the-Loop: Privacy Preserving Real-Time Scam Detection and Conversational Scambaiting by Leveraging LLMs and Federated Learning.* arXiv:2509.05362.
