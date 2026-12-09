@@ -234,11 +234,12 @@ consultation topic in `label`. Both subsets count as normal for Task 1.
 | negative (b) consultation-call class | **AI Hub Financial-Domain Customer Consultation** | 2,170 masked consultations covering banking, insurance and securities |
 | (optional) additional phishing vocabulary | 695 KorCCVi phishing examples | Used to supplement when readily accessible |
 
-Real-measured distributions of **turn length, per-stage time-on-task, and expression
-patterns** are extracted from the FSS transcripts and used as synthesis parameters.
-Specifically, the median turn count, an **attacker:victim utterance-length ratio ≈7:1**, and
-the **persuasion-signal frequency ordering (isolation > urgency > fear > authority)** are
-reflected as target statistics during synthesis. External resources are adopted only when
+For synthesis, we used the 142 FSS transcripts with at least two turns. The median
+was 19 turns per dialogue. The **ratio of total attacker characters to total victim
+characters was 7.04:1**. Persuasion signals ranked in the order **isolation > urgency >
+fear > authority**. The four-turn evaluation filter retains 141 FSS transcripts.
+
+External resources are adopted only when
 they satisfy all of ① a license permitting redistribution/derivative use, ② multi-turn
 structure, and ③ fidelity to Korean context (translated imports are avoided, since
 translationese undermines realism).

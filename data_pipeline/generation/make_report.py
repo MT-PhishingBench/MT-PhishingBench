@@ -11,11 +11,23 @@ ROOT = Path(__file__).parent
 KB = ROOT.parent.parent / "knowledge_base"
 FSS = ROOT.parent / "fss_voice" / "data"
 OUT = ROOT / "report.html"
+DATASET = ROOT.parent.parent / "dataset"
+REPO = "https://github.com/MT-PhishingBench/MT-PhishingBench"
 
 synth = json.load(open(ROOT / "synth_dialogues.json", encoding="utf-8"))
 convos = synth["conversations"]
 stats = json.load(open(FSS / "fss_stats.json", encoding="utf-8"))
 fss = json.load(open(FSS / "fss_dialogues.json", encoding="utf-8"))
+
+
+def normal_count(subset):
+    with (DATASET / f"normal_conversations({subset}).json").open(encoding="utf-8") as fp:
+        return len(json.load(fp)["conversations"])
+
+
+consulting = normal_count("consulting")
+daily = normal_count("daily")
+total = len(convos) + fss["n_conversations"] + consulting + daily
 try:
     ver = json.load(open(ROOT / "verify" / "label_verification_report.json", encoding="utf-8"))["metrics"]
 except Exception:
@@ -59,32 +71,32 @@ small {{ color:#666; }}
 # 표지
 parts.append(f"""<div class=cover>
 <h1>MT-PhishingBench</h1>
-<p style='font-size:13pt'>한국어 보이스피싱 멀티턴 대화 벤치마크 데이터셋</p>
-<p class=muted>합성 대화 {len(convos):,}건 · FSS 실데이터 {fss['n_conversations']}건<br>
+<p style='font-size:13pt'>한국어·영어 멀티턴 금융 피싱 대화 벤치마크</p>
+<p class=muted>언어별 {total:,}건 · 합성 피싱 {len(convos):,}건 · FSS 실제 피싱 {fss['n_conversations']}건<br>
+AI Hub 금융상담 {consulting:,}건 · 합성 일상 대화 {daily:,}건<br>
 금융보안원(FSI) · 종합 보고서</p>
-<p class=muted style='margin-top:40px;font-size:9pt'>github.com/FSI-AI/MT-PhishingBench</p>
+<p class=muted style='margin-top:40px;font-size:9pt'><a href="{REPO}">{REPO}</a></p>
 </div>""")
 
 # 1. 개요
 parts.append(f"""<h2>1. 개요와 기여</h2>
-<p>MT-PhishingBench는 집요한 공격자와 단계적으로 반응하는 피해자의 사실적 한국어 보이스피싱 대화를,
-금융당국 공식 사기유형 분류(T1–T9)와 실데이터(FSS)에 grounding 하여 합성한 멀티턴 벤치마크다.</p>
+<p>MT-PhishingBench는 한국어 대화와 영어 번역본을 제공한다. 매 턴 현재까지 공개된 대화만으로
+피싱 여부, 사기 유형, 진행 단계와 설득 기법, 방어 개입 시점을 평가한다.</p>
 <ul>
-<li><b>멀티턴</b>: 평균 {round(sum(len(c['turns']) for c in convos)/len(convos),1)}턴의 집요한 전개(저항→반박→순응/차단)</li>
-<li><b>3축 라벨</b>: 유형(T1–T9) × 진행단계 × 설득기법을 발화 단위로 부착</li>
-<li><b>페르소나 통제</b>: Nemotron-Personas-Korea 취약군 층화</li>
-<li><b>다태스크</b>: 탐지 · 유형분류 · 단계/기법 시퀀스 · 방어 개입시점</li>
-<li><b>이중 grounding</b>: 실 피싱(FSS)·실 정상통화(AIHub) 기반</li>
+<li><b>평가 대상</b>은 언어별 4턴 이상 대화 5,310건(피싱 2,141건, 정상 3,169건)이다. 학습용 4,270건과 테스트용 1,040건으로 나뉜다.</li>
+<li><b>합성 피싱</b>은 평균 {synth['avg_turns']}턴이며 Nemotron-Personas-Korea의 취약군별 페르소나를 사용한다.</li>
+<li><b>라벨</b>은 합성 피싱의 대화별 사기 유형과 발화별 진행 단계, 설득 기법, 개입 시점을 포함한다. FSS 실제 피싱은 탐지 평가에만 사용한다.</li>
+<li><b>검증</b>은 합성 피싱 전체의 구조 검사, 36건의 독립 LLM 검토, 30건의 사람 주석으로 구성된다.</li>
 </ul>""")
 
 # 2. 방법론
 parts.append("""<h2>2. 방법론 요약</h2>
 <h3>2.1 3축 토대</h3>
 <table><tr><th>축</th><th>내용</th><th>근거</th></tr>
-<tr><td>유형</td><td>무슨 사기인가 (T1–T9)</td><td>금융당국 공식분류(FSI)</td></tr>
+<tr><td>유형</td><td>T1–T5·T7의 59개 세부 유형 (T6·T8·T9는 보조 태그)</td><td>금융사기 분류체계(ASAP)</td></tr>
 <tr><td>진행단계</td><td>접촉→기망→행동유도→편취</td><td>Crime Script Analysis (Cornish 1994)</td></tr>
 <tr><td>설득기법</td><td>권위·긴급성·공포·고립·신뢰형성·순응유도·사회적증거</td><td>Cialdini / Stajano-Wilson(2011) / Ferreira(2015)</td></tr></table>
-<h3>2.2 생성 파이프라인</h3>
+<h3>2.2 합성 피싱 생성 파이프라인</h3>
 <p>지식베이스[A] → 설계행렬[B](유형×페르소나×outcome×난이도×채널) → 시나리오 스캐폴드[C]
 → 멀티에이전트 합성[D](도메인지식 프롬프트·메타인식 차단·outcome 통제) → 라벨 검증[E] → 품질게이트[F].
 턴길이·기법분포는 FSS 실통계에 맞춰 보정.</p>""")
@@ -92,16 +104,16 @@ parts.append("""<h2>2. 방법론 요약</h2>
 # 3. 통계
 ver_rows = "".join(f"<tr><td>{e(k)}</td><td>{e(str(v))}</td></tr>" for k, v in ver.items())
 parts.append(f"""<h2>3. 데이터셋 통계</h2>
-<h3>3.1 합성 대화 분포 ({len(convos):,}건)</h3>
+<h3>3.1 합성 피싱 대화 분포 ({len(convos):,}건)</h3>
 <table><tr><th>유형</th><th>건수</th></tr>
 {''.join(f"<tr><td>{k} {TYPE_NAME.get(k,'')}</td><td style='text-align:right'>{v}</td></tr>" for k,v in sorted(prim.items()))}</table>
 <table><tr><th>결과(outcome)</th><th>건수</th></tr>{row(sorted(outc.items()))}</table>
 <table><tr><th>채널</th><th>건수</th></tr>{row(sorted(chan.items()))}</table>
-<h3>3.2 FSS 실데이터 통계 (grounding)</h3>
+<h3>3.2 합성에 사용한 FSS 통계 (2턴 이상 {stats['n_usable(>=2turns)']}건)</h3>
 <table><tr><td>턴/대화 (median)</td><td>{stats['turns_per_conversation']['median']}</td></tr>
-<tr><td>사기범:피해자 발화량비</td><td>{stats['attacker_vs_victim_char_ratio']} : 1</td></tr>
+<tr><td>사기범과 피해자의 전체 발화 글자 수 비율</td><td>{stats['attacker_vs_victim_char_ratio']} : 1</td></tr>
 <tr><td>설득기법 신호빈도(상위)</td><td>{e(', '.join(list(stats['persuasion_technique_signal_freq'])[:4]))}</td></tr></table>
-<h3>3.3 라벨 검증 (독립 표본 {ver.get('표본 대화수','')})</h3>
+<h3>3.3 독립 LLM 라벨 검토 (합성 피싱 {ver.get('표본 대화수','')}건)</h3>
 <table>{ver_rows}</table>""")
 
 # 4. 참고문헌
@@ -132,7 +144,7 @@ parts.append("""<h2>4. 참고문헌</h2>
 <li>NVIDIA (2026). Nemotron-Personas-Korea (CC BY 4.0).</li>
 <li>금융감독원 보이스피싱 체험관 "바로 이 목소리" (실 피싱 음성).</li>
 <li>Gebru, T. et al. (2021). Datasheets for Datasets. CACM.</li></ul>
-<h3>윤리</h3><p><small>모든 대화는 합성이며 탐지·방어 연구 전용. 실 피싱은 공개자료 전사 텍스트만 grounding 에 사용. 텍스트 전용·비식별.</small></p>""")
+<h3>윤리</h3><p><small>탐지·방어 연구용 텍스트 데이터로, 실제 FSS 피싱 전사문과 개인정보를 마스킹한 AI Hub 금융상담, 합성 피싱 및 일상 대화를 포함한다. FSS 녹음 파일은 제외한다.</small></p>""")
 
 # 5. FSS 실데이터 예시 (앞 3건)
 def render_turns(turns, show_tags=True):

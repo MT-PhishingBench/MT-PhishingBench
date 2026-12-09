@@ -23,19 +23,20 @@
     "T2": 187,
     "T4": 241
   },
-  "note_negatives": "정상통화(negative) 클래스는 미포함(추후 AIHub 실데이터/합성 결합 예정) — 현재 전량 phishing.",
+  "note_negatives": "이 파일에는 피싱 대화만 포함됩니다. 정상 대화는 normal_conversations(daily).json과 normal_conversations(consulting).json에 있습니다.",
   "schema": {
     "id": "str",
     "source": "synthetic|fss_real",
     "label": "phishing",
     "fraud_type": "{primary_code,primary_path,leaf} | null(fss)",
-    "modus_operandi": "[T6/T8 태그]",
+    "modus_operandi": "[T6/T8 태그 또는 텍스트 설명]",
     "laundering_overlay": "[T9 태그]",
-    "channel": "call|sms|messenger",
+    "channel": "call|messenger",
     "outcome": "성공|미수|중도차단 | null(fss)",
     "susceptibility": "0-1 | null",
     "victim_persona": "{Nemotron 필드} | null",
     "source_url": "FSS 원본링크 | null",
+    "title": "str (FSS만 해당)",
     "split": "train|test",
     "turns": "[{idx,speaker(사기범/피해자),text,stage,psych_technique[],intervention_point}]"
   },

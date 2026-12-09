@@ -17,6 +17,14 @@ we collect and refine actual voice-phishing call recordings from 101 posts into 
 > `data/stt_dialogues/<nttId>__<k>.txt` (mishearings or indecipherable segments are saved as `<nttId>__SKIP.txt`).
 
 ## Setup & Execution
+
+For benchmark use, read the released `data/fss_dialogues.json` directly. A fresh clone
+does not include the per-call text files needed to rebuild it. Before running the merge,
+restore all indexed body-text files and finish the STT refinement step. For each video-only
+post, supply consecutive `<nttId>__1.txt`, `<nttId>__2.txt`, … files in `data/stt_dialogues/`
+or a single `<nttId>__SKIP.txt` marker for manual transcription. Missing or invalid inputs
+stop the merge before either output is replaced.
+
 ```bash
 brew install ffmpeg
 python3    -m venv .venv    && .venv/bin/pip    install requests      # collection/download/build
@@ -38,5 +46,5 @@ python3.12 -m venv .venv-tx && .venv-tx/bin/pip install mlx-whisper   # transcri
 - 101 posts → **170 dialogues** (73 from body text + 97 from STT) + 10 cases requiring manual transcription.
 
 ## Notes
-- Original video/audio files are not redistributed (`.gitignore`). Only transcripts and dialogue text are committed.
+- Original video/audio files are not redistributed (`.gitignore`). The merged text dataset is included.
 - A single post may contain multiple reported cases (e.g., "reported on 6 separate occasions..."), so the number of dialogues exceeds the number of posts.

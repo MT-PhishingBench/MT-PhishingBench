@@ -1,5 +1,5 @@
 {
-  "name": "FSVishingBench (English)",
+  "name": "MT-PhishingBench (English)",
   "version": "0.1",
   "description": "English translation of a Korean voice-phishing multi-turn dialogue benchmark. Synthetic (fully labeled) + FSS real-world data (speaker labels only).",
   "n_total": 2170,
@@ -23,21 +23,22 @@
     "T2": 187,
     "T4": 241
   },
-  "note_negatives": "The negative (legitimate call) class is not included here; see negative_conversations(daily)_en.json.",
+  "note_negatives": "This file contains only phishing dialogues. See normal_conversations(daily)_en.json and normal_conversations(consulting)_en.json for normal dialogues.",
   "schema": {
     "id": "str",
     "source": "synthetic|fss_real",
     "label": "phishing",
     "fraud_type": "{primary_code,primary_path,leaf} | null(fss)",
-    "modus_operandi": "[T6/T8 태그]",
-    "laundering_overlay": "[T9 태그]",
-    "channel": "call|sms|messenger",
-    "outcome": "성공|미수|중도차단 | null(fss)",
+    "modus_operandi": "[T6/T8 tags or free-text descriptions]",
+    "laundering_overlay": "[T9 tags]",
+    "channel": "call|messenger",
+    "outcome": "success|attempted|interrupted | null(fss)",
     "susceptibility": "0-1 | null",
-    "victim_persona": "{Nemotron 필드} | null",
-    "source_url": "FSS 원본링크 | null",
+    "victim_persona": "{Nemotron fields} | null",
+    "source_url": "FSS source URL | null",
+    "title": "str (FSS only)",
     "split": "train|test",
-    "turns": "[{idx,speaker(사기범/피해자),text,stage,psych_technique[],intervention_point}]"
+    "turns": "[{idx,speaker(Fraudster/Victim),text,stage,psych_technique[],intervention_point}]"
   },
   "taxonomy_ref": "knowledge_base/taxonomy_t1_t9.json",
   "language": "en",
