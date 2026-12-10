@@ -47,6 +47,8 @@ Task 2 assigns each simulated phishing dialogue to one of 59 leaf classes under 
 T6, T8 and T9 are auxiliary tags.
 See the [methodology](docs/METHODOLOGY.md) and [references](docs/REFERENCES.md).
 
+See the [scoring guide](benchmarking/README.md) for the input format and command to score model responses.
+
 **Paper** — *Beyond Detection: A Turn-Level Benchmark for LLM Understanding of Conversational Financial Phishing*
 
 ## Repository Structure
@@ -58,6 +60,7 @@ data_pipeline/
   personas/                   # 750 Nemotron vulnerability-group personas
   generation/                 # design matrix (2,000 cells) · synthesis · label verification · report generation
 prompts/                      # Expert guidance for RQ2
+benchmarking/                 # Scorer for Tasks 1–4
 docs/                         # METHODOLOGY.md · REFERENCES.md · dataset report
 ```
 
