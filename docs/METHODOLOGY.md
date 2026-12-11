@@ -168,7 +168,6 @@ signal was lost as tagging metadata but appears to be reflected in the generated
 ```jsonc
 {
   "id": "synth_C1645",
-  "channel": "call",
   "label": "phishing",
   "fraud_type": {
     "primary_code": "T1.1.1",
@@ -200,7 +199,6 @@ signal was lost as tagging metadata but appears to be reflected in the generated
   },
   "modus_operandi": [],
   "laundering_overlay": [],
-  "channel": "call",
   "outcome": "",                       // ← left as an empty string rather than a summary sentence
   "susceptibility": null,
   "victim_persona": {
@@ -230,7 +228,7 @@ consultation topic in `label`. Both subsets count as normal for Task 1.
 | Phishing anchor (register, progression, length) | **FSS "This Is the Voice"** | Of 101 posts reviewed, 91 yielded 170 dialogues (73 from post text and 97 transcribed from audio). Of these, 141 meet the four-turn minimum. |
 | negative (a) everyday-conversation — topic/register **seed** | **AI Hub Korean SNS Multi-Turn Dialogue (012)** and **Everyday Text Dialogue by Topic (020)** | Rule-based filtering and heuristic scoring select 300 examples per topic (8,700 total) to guide generation. |
 | negative (a) everyday-conversation — persona **grounding** | **nvidia/Nemotron-Personas-Korea** | Extracted and reduced demographic fields only from the 7.6GB original (547MB → a 3,000-person stratified sample), with age/gender constraints applied per relationship type. Age, gender, occupation, and region fields remain in the record as-is |
-| negative (a) everyday-conversation — T4-matching scene **seed** | Records with T4.1.x/T4.2.x (channel=call) from **MT-PhishingBench.jsonl** | Only the triggering situation of the fraud scenario is referenced; names/details are rewritten |
+| negative (a) everyday-conversation — T4-matching scene **seed** | T4.1.x and T4.2.x call scenarios selected from **MT-PhishingBench.jsonl** during generation | Only the triggering situation of the fraud scenario is referenced; names/details are rewritten |
 | negative (b) consultation-call class | **AI Hub Financial-Domain Customer Consultation** | 2,170 masked consultations covering banking, insurance and securities |
 | (optional) additional phishing vocabulary | 695 KorCCVi phishing examples | Used to supplement when readily accessible |
 

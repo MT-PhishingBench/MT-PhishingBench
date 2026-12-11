@@ -37,7 +37,6 @@ English versions use the suffix `_en`, e.g. `normal_conversations(consulting)_en
   "label": "phishing",
   "fraud_type": {"primary_code":"T1.1.1","primary_path":[...],"leaf":"..."},  // null for FSS
   "modus_operandi": ["T6.2.1 ..."], "laundering_overlay": ["T9.1.1 ..."],
-  "channel": "call|messenger",
   "outcome": "success|attempted|interrupted",               // null for FSS
   "susceptibility": 0.39,                                  // null for FSS
   "victim_persona": { /* Nemotron fields */ },             // null for FSS
@@ -67,7 +66,6 @@ The Korean files use Korean speaker and outcome labels, e.g. `사기범` and `�
     "primary_type": "sharing"
   },
   "modus_operandi": [], "laundering_overlay": [],
-  "channel": "call",
   "outcome": "",                          // mostly an empty string in the release
   "susceptibility": null,
   "victim_persona": { /* Nemotron fields */ },

@@ -22,7 +22,6 @@
   "fraud_type": "relationship_type(friend, family, coworker, school_junior), primary_type(sharing, request, relationship_maintenance)",
   "modus_operandi": "",
   "laundering_overlay": "",
-  "channel": "call",
   "outcome": "",
   "susceptibility": "null",
   "victim_persona": "{Nemotron fields} | null",
@@ -42,7 +41,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -196,7 +194,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -350,7 +347,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -488,7 +484,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -610,7 +605,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -764,7 +758,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -910,7 +903,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1056,7 +1048,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1194,7 +1185,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1356,7 +1346,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1510,7 +1499,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1648,7 +1636,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1786,7 +1773,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -1924,7 +1910,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2078,7 +2063,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2224,7 +2208,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2378,7 +2361,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2516,7 +2498,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2670,7 +2651,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2824,7 +2804,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -2962,7 +2941,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3108,7 +3086,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3246,7 +3223,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3400,7 +3376,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3562,7 +3537,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3716,7 +3690,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -3870,7 +3843,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4016,7 +3988,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4170,7 +4141,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4316,7 +4286,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4478,7 +4447,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4640,7 +4608,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4802,7 +4769,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -4932,7 +4898,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5086,7 +5051,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5224,7 +5188,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5378,7 +5341,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5516,7 +5478,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5670,7 +5631,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5808,7 +5768,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -5954,7 +5913,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6092,7 +6050,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6230,7 +6187,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6368,7 +6324,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6522,7 +6477,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6676,7 +6630,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6830,7 +6783,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -6968,7 +6920,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7106,7 +7057,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7252,7 +7202,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7406,7 +7355,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7552,7 +7500,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7674,7 +7621,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7828,7 +7774,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -7982,7 +7927,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8120,7 +8064,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8242,7 +8185,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8396,7 +8338,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8534,7 +8475,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8672,7 +8612,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8826,7 +8765,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -8964,7 +8902,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9102,7 +9039,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9232,7 +9168,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9386,7 +9321,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9524,7 +9458,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9654,7 +9587,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9792,7 +9724,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -9922,7 +9853,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10060,7 +9990,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10190,7 +10119,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10328,7 +10256,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10474,7 +10401,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10596,7 +10522,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10750,7 +10675,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -10904,7 +10828,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11058,7 +10981,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11212,7 +11134,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11366,7 +11287,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11512,7 +11432,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11658,7 +11577,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11812,7 +11730,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -11958,7 +11875,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12096,7 +12012,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12234,7 +12149,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12388,7 +12302,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12542,7 +12455,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12696,7 +12608,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12834,7 +12745,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -12972,7 +12882,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13118,7 +13027,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13256,7 +13164,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13402,7 +13309,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13532,7 +13438,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13670,7 +13575,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13824,7 +13728,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -13978,7 +13881,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14132,7 +14034,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14286,7 +14187,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14456,7 +14356,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14610,7 +14509,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14748,7 +14646,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -14902,7 +14799,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15056,7 +14952,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15178,7 +15073,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15332,7 +15226,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15486,7 +15379,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15624,7 +15516,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15754,7 +15645,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -15908,7 +15798,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16030,7 +15919,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16152,7 +16040,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16298,7 +16185,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16436,7 +16322,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16574,7 +16459,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16720,7 +16604,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -16874,7 +16757,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17028,7 +16910,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17166,7 +17047,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17312,7 +17192,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17466,7 +17345,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17620,7 +17498,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17774,7 +17651,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -17928,7 +17804,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18082,7 +17957,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18220,7 +18094,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18374,7 +18247,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18528,7 +18400,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18674,7 +18545,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18828,7 +18698,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -18982,7 +18851,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19136,7 +19004,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19282,7 +19149,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19436,7 +19302,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19590,7 +19455,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19728,7 +19592,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -19866,7 +19729,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20012,7 +19874,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20166,7 +20027,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20312,7 +20172,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20466,7 +20325,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20604,7 +20462,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20750,7 +20607,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -20888,7 +20744,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21026,7 +20881,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21164,7 +21018,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21318,7 +21171,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21472,7 +21324,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21610,7 +21461,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21764,7 +21614,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -21910,7 +21759,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22064,7 +21912,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22202,7 +22049,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22348,7 +22194,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22510,7 +22355,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22664,7 +22508,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22818,7 +22661,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -22956,7 +22798,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23110,7 +22951,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23248,7 +23088,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23402,7 +23241,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23532,7 +23370,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23670,7 +23507,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23808,7 +23644,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -23962,7 +23797,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24092,7 +23926,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24246,7 +24079,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24384,7 +24216,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24538,7 +24369,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24692,7 +24522,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24838,7 +24667,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -24992,7 +24820,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25138,7 +24965,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25276,7 +25102,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25406,7 +25231,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25536,7 +25360,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25690,7 +25513,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25828,7 +25650,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -25958,7 +25779,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26096,7 +25916,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26250,7 +26069,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26380,7 +26198,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26534,7 +26351,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26688,7 +26504,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26826,7 +26641,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -26972,7 +26786,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27118,7 +26931,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27256,7 +27068,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27402,7 +27213,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27548,7 +27358,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27702,7 +27511,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27832,7 +27640,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -27986,7 +27793,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28140,7 +27946,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28294,7 +28099,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28432,7 +28236,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28586,7 +28389,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28732,7 +28534,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -28886,7 +28687,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29032,7 +28832,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29170,7 +28969,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29332,7 +29130,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29470,7 +29267,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29624,7 +29420,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29770,7 +29565,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -29924,7 +29718,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30070,7 +29863,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30200,7 +29992,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30346,7 +30137,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30492,7 +30282,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30646,7 +30435,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30776,7 +30564,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -30930,7 +30717,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31084,7 +30870,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31206,7 +30991,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31344,7 +31128,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31466,7 +31249,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31620,7 +31402,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31766,7 +31547,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -31920,7 +31700,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32074,7 +31853,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32220,7 +31998,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32366,7 +32143,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32512,7 +32288,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32666,7 +32441,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32820,7 +32594,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -32942,7 +32715,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33104,7 +32876,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33226,7 +32997,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33372,7 +33142,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33518,7 +33287,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33664,7 +33432,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33802,7 +33569,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -33940,7 +33706,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34078,7 +33843,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34224,7 +33988,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34378,7 +34141,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34508,7 +34270,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34662,7 +34423,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34816,7 +34576,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -34954,7 +34713,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35084,7 +34842,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35246,7 +35003,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35400,7 +35156,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35538,7 +35293,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35692,7 +35446,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35830,7 +35583,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -35976,7 +35728,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36114,7 +35865,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36252,7 +36002,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36390,7 +36139,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36528,7 +36276,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36682,7 +36429,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36836,7 +36582,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -36974,7 +36719,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37112,7 +36856,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37250,7 +36993,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37396,7 +37138,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37550,7 +37291,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37704,7 +37444,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -37858,7 +37597,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38012,7 +37750,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38166,7 +37903,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38288,7 +38024,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38458,7 +38193,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38588,7 +38322,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38726,7 +38459,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -38864,7 +38596,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39018,7 +38749,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39156,7 +38886,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39278,7 +39007,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39408,7 +39136,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39554,7 +39281,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39692,7 +39418,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -39846,7 +39571,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40000,7 +39724,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40154,7 +39877,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40292,7 +40014,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40414,7 +40135,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40552,7 +40272,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40706,7 +40425,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -40860,7 +40578,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41006,7 +40723,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41160,7 +40876,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41298,7 +41013,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41436,7 +41150,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41590,7 +41303,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41744,7 +41456,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -41898,7 +41609,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42052,7 +41762,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42198,7 +41907,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42352,7 +42060,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42490,7 +42197,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42644,7 +42350,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42766,7 +42471,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -42904,7 +42608,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43026,7 +42729,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43164,7 +42866,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43302,7 +43003,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43456,7 +43156,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43594,7 +43293,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43740,7 +43438,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -43878,7 +43575,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44024,7 +43720,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44178,7 +43873,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44332,7 +44026,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44478,7 +44171,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44632,7 +44324,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44786,7 +44477,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -44940,7 +44630,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45086,7 +44775,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45240,7 +44928,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45378,7 +45065,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45508,7 +45194,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45662,7 +45347,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45800,7 +45484,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -45954,7 +45637,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46108,7 +45790,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46246,7 +45927,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46400,7 +46080,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46554,7 +46233,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46700,7 +46378,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46854,7 +46531,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -46992,7 +46668,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47130,7 +46805,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47268,7 +46942,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47406,7 +47079,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47552,7 +47224,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47690,7 +47361,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47836,7 +47506,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -47982,7 +47651,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48112,7 +47780,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48266,7 +47933,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48420,7 +48086,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48558,7 +48223,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48704,7 +48368,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -48858,7 +48521,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49012,7 +48674,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49158,7 +48819,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49304,7 +48964,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49458,7 +49117,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49596,7 +49254,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49734,7 +49391,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -49888,7 +49544,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50018,7 +49673,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50156,7 +49810,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50302,7 +49955,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50440,7 +50092,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50586,7 +50237,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50724,7 +50374,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -50878,7 +50527,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51016,7 +50664,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51154,7 +50801,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51308,7 +50954,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51462,7 +51107,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51608,7 +51252,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51754,7 +51397,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -51900,7 +51542,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52054,7 +51695,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52208,7 +51848,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52346,7 +51985,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52500,7 +52138,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52654,7 +52291,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52800,7 +52436,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -52930,7 +52565,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53084,7 +52718,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53238,7 +52871,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53376,7 +53008,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53514,7 +53145,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53668,7 +53298,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53822,7 +53451,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -53976,7 +53604,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54130,7 +53757,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54276,7 +53902,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54406,7 +54031,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54560,7 +54184,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54714,7 +54337,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54852,7 +54474,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -54998,7 +54619,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55152,7 +54772,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55306,7 +54925,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55460,7 +55078,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55598,7 +55215,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55752,7 +55368,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -55898,7 +55513,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56036,7 +55650,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56174,7 +55787,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56328,7 +55940,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56474,7 +56085,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56612,7 +56222,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56766,7 +56375,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -56912,7 +56520,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57066,7 +56673,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57220,7 +56826,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57358,7 +56963,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57512,7 +57116,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57650,7 +57253,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57804,7 +57406,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -57942,7 +57543,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58088,7 +57688,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58242,7 +57841,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58396,7 +57994,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58550,7 +58147,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58704,7 +58300,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58842,7 +58437,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -58980,7 +58574,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59134,7 +58727,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59288,7 +58880,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59418,7 +59009,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59556,7 +59146,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59694,7 +59283,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59840,7 +59428,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -59994,7 +59581,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60148,7 +59734,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60302,7 +59887,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60456,7 +60040,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60602,7 +60185,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60756,7 +60338,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -60894,7 +60475,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61040,7 +60620,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61194,7 +60773,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61332,7 +60910,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61470,7 +61047,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61624,7 +61200,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61778,7 +61353,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -61932,7 +61506,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62086,7 +61659,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62216,7 +61788,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62370,7 +61941,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62524,7 +62094,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62646,7 +62215,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62792,7 +62360,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -62930,7 +62497,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63068,7 +62634,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63214,7 +62779,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63352,7 +62916,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63498,7 +63061,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63620,7 +63182,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63758,7 +63319,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -63896,7 +63456,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64050,7 +63609,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64204,7 +63762,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64358,7 +63915,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64512,7 +64068,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64666,7 +64221,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64812,7 +64366,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -64950,7 +64503,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65088,7 +64640,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65234,7 +64785,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65388,7 +64938,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65526,7 +65075,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65680,7 +65228,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65818,7 +65365,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -65972,7 +65518,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66110,7 +65655,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66264,7 +65808,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66418,7 +65961,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66564,7 +66106,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66718,7 +66259,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -66848,7 +66388,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67002,7 +66541,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67148,7 +66686,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67294,7 +66831,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67424,7 +66960,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67570,7 +67105,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67716,7 +67250,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -67854,7 +67387,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68008,7 +67540,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68154,7 +67685,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68308,7 +67838,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68462,7 +67991,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68600,7 +68128,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68754,7 +68281,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -68884,7 +68410,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69038,7 +68563,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69192,7 +68716,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69338,7 +68861,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69492,7 +69014,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69646,7 +69167,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69784,7 +69304,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -69914,7 +69433,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70052,7 +69570,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70190,7 +69707,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70344,7 +69860,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70482,7 +69997,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70620,7 +70134,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70750,7 +70263,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -70888,7 +70400,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71026,7 +70537,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71164,7 +70674,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71318,7 +70827,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71472,7 +70980,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71618,7 +71125,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71756,7 +71262,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -71910,7 +71415,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72064,7 +71568,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72202,7 +71705,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72340,7 +71842,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72470,7 +71971,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72608,7 +72108,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72746,7 +72245,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -72892,7 +72390,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73038,7 +72535,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73176,7 +72672,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73330,7 +72825,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73468,7 +72962,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73622,7 +73115,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73768,7 +73260,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -73914,7 +73405,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74068,7 +73558,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74222,7 +73711,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74376,7 +73864,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74514,7 +74001,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74652,7 +74138,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74806,7 +74291,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -74928,7 +74412,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75074,7 +74557,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75204,7 +74686,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75342,7 +74823,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75496,7 +74976,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75634,7 +75113,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75788,7 +75266,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -75942,7 +75419,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76096,7 +75572,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76234,7 +75709,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76372,7 +75846,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76518,7 +75991,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76672,7 +76144,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76810,7 +76281,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -76948,7 +76418,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77102,7 +76571,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77240,7 +76708,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77378,7 +76845,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77532,7 +76998,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77686,7 +77151,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77824,7 +77288,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -77970,7 +77433,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78124,7 +77586,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78262,7 +77723,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78384,7 +77844,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78530,7 +77989,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78684,7 +78142,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78822,7 +78279,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -78960,7 +78416,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79082,7 +78537,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79220,7 +78674,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79358,7 +78811,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79496,7 +78948,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79634,7 +79085,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79772,7 +79222,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -79918,7 +79367,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80064,7 +79512,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80218,7 +79665,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80364,7 +79810,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80510,7 +79955,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80656,7 +80100,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80802,7 +80245,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -80948,7 +80390,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81102,7 +80543,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81240,7 +80680,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81394,7 +80833,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81540,7 +80978,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81678,7 +81115,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81808,7 +81244,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -81962,7 +81397,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82116,7 +81550,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82262,7 +81695,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82400,7 +81832,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82522,7 +81953,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82676,7 +82106,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82822,7 +82251,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -82960,7 +82388,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83098,7 +82525,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83252,7 +82678,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83406,7 +82831,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83560,7 +82984,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83714,7 +83137,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -83852,7 +83274,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84006,7 +83427,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84160,7 +83580,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84298,7 +83717,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84436,7 +83854,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84574,7 +83991,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84720,7 +84136,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -84866,7 +84281,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85020,7 +84434,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85174,7 +84587,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85312,7 +84724,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85466,7 +84877,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85604,7 +85014,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85742,7 +85151,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -85888,7 +85296,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86042,7 +85449,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86196,7 +85602,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86342,7 +85747,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86496,7 +85900,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86650,7 +86053,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86796,7 +86198,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -86934,7 +86335,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87064,7 +86464,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87218,7 +86617,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87372,7 +86770,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87518,7 +86915,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87656,7 +87052,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87810,7 +87205,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -87964,7 +87358,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88102,7 +87495,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88240,7 +87632,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88394,7 +87785,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88516,7 +87906,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88662,7 +88051,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88800,7 +88188,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -88954,7 +88341,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89108,7 +88494,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89262,7 +88647,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89416,7 +88800,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89570,7 +88953,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89716,7 +89098,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89870,7 +89251,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -89992,7 +89372,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90130,7 +89509,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90284,7 +89662,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90430,7 +89807,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90576,7 +89952,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90722,7 +90097,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -90876,7 +90250,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91022,7 +90395,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91168,7 +90540,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91314,7 +90685,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91460,7 +90830,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91598,7 +90967,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91736,7 +91104,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -91890,7 +91257,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92028,7 +91394,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92182,7 +91547,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92336,7 +91700,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92490,7 +91853,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92628,7 +91990,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92782,7 +92143,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -92928,7 +92288,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93074,7 +92433,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93204,7 +92562,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93358,7 +92715,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93520,7 +92876,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93674,7 +93029,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93820,7 +93174,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -93974,7 +93327,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94128,7 +93480,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94266,7 +93617,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94420,7 +93770,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94542,7 +93891,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94680,7 +94028,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94834,7 +94181,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -94988,7 +94334,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95142,7 +94487,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95288,7 +94632,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95426,7 +94769,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95564,7 +94906,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95702,7 +95043,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -95856,7 +95196,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96010,7 +95349,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96164,7 +95502,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96318,7 +95655,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96456,7 +95792,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96594,7 +95929,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96732,7 +96066,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -96878,7 +96211,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97032,7 +96364,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97162,7 +96493,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97300,7 +96630,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97454,7 +96783,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97608,7 +96936,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97762,7 +97089,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -97900,7 +97226,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98054,7 +97379,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98208,7 +97532,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98346,7 +97669,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98484,7 +97806,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98638,7 +97959,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98776,7 +98096,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -98930,7 +98249,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99068,7 +98386,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99206,7 +98523,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99344,7 +98660,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99490,7 +98805,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99644,7 +98958,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99798,7 +99111,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -99936,7 +99248,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100074,7 +99385,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100228,7 +99538,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100374,7 +99683,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100536,7 +99844,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100690,7 +99997,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100844,7 +100150,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -100982,7 +100287,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101128,7 +100432,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101282,7 +100585,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101436,7 +100738,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101582,7 +100883,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101736,7 +101036,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -101890,7 +101189,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102028,7 +101326,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102182,7 +101479,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102336,7 +101632,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102490,7 +101785,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102644,7 +101938,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102798,7 +102091,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -102920,7 +102212,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103074,7 +102365,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103212,7 +102502,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103350,7 +102639,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103488,7 +102776,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103626,7 +102913,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103764,7 +103050,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -103902,7 +103187,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104056,7 +103340,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104210,7 +103493,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104364,7 +103646,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104502,7 +103783,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104648,7 +103928,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104802,7 +104081,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -104956,7 +104234,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105094,7 +104371,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105232,7 +104508,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105386,7 +104661,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105540,7 +104814,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105670,7 +104943,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105824,7 +105096,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -105978,7 +105249,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106132,7 +105402,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106286,7 +105555,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106424,7 +105692,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106578,7 +105845,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106724,7 +105990,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -106870,7 +106135,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107008,7 +106272,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107154,7 +106417,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107308,7 +106570,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107454,7 +106715,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107608,7 +106868,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107746,7 +107005,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -107884,7 +107142,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108022,7 +107279,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108160,7 +107416,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108314,7 +107569,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108468,7 +107722,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108622,7 +107875,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108760,7 +108012,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -108898,7 +108149,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109036,7 +108286,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109158,7 +108407,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109312,7 +108560,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109450,7 +108697,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109588,7 +108834,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109742,7 +108987,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -109880,7 +109124,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110010,7 +109253,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110148,7 +109390,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110278,7 +109519,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110432,7 +109672,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110570,7 +109809,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110724,7 +109962,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -110878,7 +110115,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111032,7 +110268,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111170,7 +110405,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111324,7 +110558,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111478,7 +110711,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111632,7 +110864,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111786,7 +111017,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -111940,7 +111170,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112094,7 +111323,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112248,7 +111476,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112402,7 +111629,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112548,7 +111774,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112678,7 +111903,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112832,7 +112056,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -112970,7 +112193,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113124,7 +112346,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113278,7 +112499,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113432,7 +112652,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113578,7 +112797,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113732,7 +112950,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -113886,7 +113103,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114016,7 +113232,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114138,7 +113353,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114276,7 +113490,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114414,7 +113627,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114568,7 +113780,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114706,7 +113917,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114836,7 +114046,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -114990,7 +114199,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115144,7 +114352,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115290,7 +114497,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115428,7 +114634,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115574,7 +114779,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115704,7 +114908,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115842,7 +115045,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -115980,7 +115182,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116118,7 +115319,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116256,7 +115456,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116410,7 +115609,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116564,7 +115762,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116718,7 +115915,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -116864,7 +116060,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117002,7 +116197,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117156,7 +116350,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117302,7 +116495,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117456,7 +116648,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117594,7 +116785,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117748,7 +116938,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -117886,7 +117075,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118008,7 +117196,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118154,7 +117341,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118292,7 +117478,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118430,7 +117615,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118576,7 +117760,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118730,7 +117913,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -118884,7 +118066,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119014,7 +118195,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119152,7 +118332,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119306,7 +118485,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119444,7 +118622,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119582,7 +118759,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119720,7 +118896,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -119874,7 +119049,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120020,7 +119194,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120158,7 +119331,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120312,7 +119484,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120466,7 +119637,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120620,7 +119790,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120774,7 +119943,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -120912,7 +120080,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121050,7 +120217,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121188,7 +120354,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121318,7 +120483,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121456,7 +120620,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121610,7 +120773,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121764,7 +120926,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -121918,7 +121079,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122072,7 +121232,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122210,7 +121369,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122340,7 +121498,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122494,7 +121651,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122648,7 +121804,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122794,7 +121949,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -122932,7 +122086,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123062,7 +122215,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123208,7 +122360,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123354,7 +122505,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123492,7 +122642,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123646,7 +122795,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123800,7 +122948,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -123954,7 +123101,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124100,7 +123246,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124254,7 +123399,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124408,7 +123552,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124554,7 +123697,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124708,7 +123850,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124846,7 +123987,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -124984,7 +124124,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125130,7 +124269,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125268,7 +124406,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125422,7 +124559,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125560,7 +124696,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125706,7 +124841,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -125852,7 +124986,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126006,7 +125139,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126160,7 +125292,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126298,7 +125429,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126452,7 +125582,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126606,7 +125735,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126760,7 +125888,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -126906,7 +126033,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127060,7 +126186,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127198,7 +126323,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127344,7 +126468,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127466,7 +126589,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127604,7 +126726,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127758,7 +126879,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -127896,7 +127016,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128050,7 +127169,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128204,7 +127322,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128358,7 +127475,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128496,7 +127612,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128634,7 +127749,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128788,7 +127902,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -128934,7 +128047,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129080,7 +128192,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129226,7 +128337,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129372,7 +128482,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129526,7 +128635,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129664,7 +128772,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129810,7 +128917,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -129948,7 +129054,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130102,7 +129207,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130248,7 +129352,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130386,7 +129489,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130532,7 +129634,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130678,7 +129779,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130824,7 +129924,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -130970,7 +130069,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131124,7 +130222,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131246,7 +130343,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131384,7 +130480,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131538,7 +130633,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131676,7 +130770,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131814,7 +130907,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -131968,7 +131060,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132106,7 +131197,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132244,7 +131334,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132398,7 +131487,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132536,7 +131624,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132674,7 +131761,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132828,7 +131914,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -132982,7 +132067,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133120,7 +132204,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133274,7 +132357,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133420,7 +132502,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133566,7 +132647,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133704,7 +132784,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -133858,7 +132937,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134004,7 +133082,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134142,7 +133219,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134280,7 +133356,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134418,7 +133493,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134580,7 +133654,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134718,7 +133791,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -134872,7 +133944,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135026,7 +134097,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135172,7 +134242,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135318,7 +134387,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135464,7 +134532,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135602,7 +134669,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135748,7 +134814,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -135886,7 +134951,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136040,7 +135104,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136194,7 +135257,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136332,7 +135394,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136470,7 +135531,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136608,7 +135668,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136746,7 +135805,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -136900,7 +135958,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137038,7 +136095,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137184,7 +136240,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137338,7 +136393,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137476,7 +136530,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137614,7 +136667,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137768,7 +136820,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -137922,7 +136973,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138068,7 +137118,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138214,7 +137263,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138360,7 +137408,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138490,7 +137537,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138636,7 +137682,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138790,7 +137835,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -138944,7 +137988,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139098,7 +138141,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139252,7 +138294,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139390,7 +138431,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139528,7 +138568,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139666,7 +138705,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139820,7 +138858,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -139974,7 +139011,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140096,7 +139132,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140242,7 +139277,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140380,7 +139414,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140518,7 +139551,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140672,7 +139704,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140826,7 +139857,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -140964,7 +139994,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141094,7 +140123,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141232,7 +140260,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141370,7 +140397,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141524,7 +140550,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141678,7 +140703,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141816,7 +140840,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -141970,7 +140993,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142124,7 +141146,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142278,7 +141299,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142416,7 +141436,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142562,7 +141581,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142708,7 +141726,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -142862,7 +141879,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143016,7 +142032,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143154,7 +142169,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143308,7 +142322,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143446,7 +142459,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143600,7 +142612,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143738,7 +142749,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -143876,7 +142886,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144022,7 +143031,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144176,7 +143184,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144330,7 +143337,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144484,7 +143490,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144622,7 +143627,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144760,7 +143764,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -144906,7 +143909,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -145044,7 +144046,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -145174,7 +144175,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
@@ -145336,7 +144336,6 @@
    },
    "modus_operandi": [],
    "laundering_overlay": [],
-   "channel": "call",
    "outcome": "",
    "susceptibility": null,
    "victim_persona": {
