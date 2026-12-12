@@ -51,6 +51,33 @@ See the [scoring guide](benchmarking/README.md) for the input format and command
 
 **Paper** — *Beyond Detection: A Turn-Level Benchmark for LLM Understanding of Conversational Financial Phishing*
 
+
+## Evaluation Setup
+
+The paper reports results on the held-out test split: **1,040 conversations** (426 phishing ·
+434 financial consultation · 180 everyday) with **22,901 checkpoints**. At each checkpoint the
+model receives only the observed prefix; its previous predictions are not carried forward.
+
+| Item | Setting |
+|---|---|
+| Models | Commercial (via APIs): GPT-5 · Gemini-Pro · Claude-4 Sonnet · GPT-3.5. Open-weight (local): Qwen3-32B · DeepSeek-R1-32B · Gemma3-27B · Llama3.1-8B |
+| Prompting | Identical English instruction prompt and settings for every model; no fine-tuning |
+| Language | Main results use the English test split. The same models were also evaluated on the original Korean conversations; the model ranking is preserved. |
+| Open-weight serving | Ollama on a workstation with 2× NVIDIA A100 (80GB), AMD EPYC-class CPUs and 512GB RAM |
+| Finance-specific LLMs | FinMA and FinGPT averaged 20% or less on our tasks and are not included in the main results |
+
+### Metrics
+
+| Task | Metric | Scored on |
+|---|---|---|
+| 1. Detection | F₂ at the final checkpoint | All test conversations |
+| 2. Fraud type | Hierarchical F-score at the final checkpoint (a correct ancestor earns partial credit) | Phishing conversations correctly detected at the final checkpoint that have the required annotations |
+| 3. Stage & persuasion | Example-based F₁ for persuasion techniques, averaged over annotated turns | Same as Task 2 |
+| 4. Intervention timing | First intervention scored against the annotated reference window with a pinball-loss–based score (τ = 0.9). Late interventions are penalized more than early ones; a missed intervention scores zero. | Same as Task 2 |
+
+See the [scoring guide](benchmarking/README.md) for full scoring definitions, the input format and the command to score model responses.
+
+
 ## Repository Structure
 ```
 dataset/                      # Phishing, consultation and everyday dialogue files in Korean and English
