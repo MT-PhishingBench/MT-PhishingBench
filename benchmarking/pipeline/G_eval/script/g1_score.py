@@ -4,6 +4,8 @@
 
 import argparse
 import json
+import random
+import statistics
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -167,8 +169,8 @@ def score_case(case_id, responses, answer):
         task4.update({
             "true_point": true_point,
             "timing_error": terror,
-            "timing_score_asymmetric": asym_score,  
-            "timing_score_symmetric": sym_score,     
+            "timing_score_asymmetric": asym_score,
+            "timing_score_symmetric": sym_score,
             "hit": sm.hit_rate_flag(terror),
             "complete_miss": declared_idx is None,
         })
@@ -254,7 +256,6 @@ def aggregate(case_scores):
     # v2: Composite = mean(Task1 F2, Task2 hF, Task3 example-F1, Task4 비대칭 Timing Score)
     composite_parts = [v for v in [f2, task2_hF_avg, task3_example_f1, task4_asym_avg] if v is not None]
     composite = sum(composite_parts) / len(composite_parts) if composite_parts else None
-    
     composite_v1_parts = [v for v in [f1, task2_hF_avg, task3_example_f1, task4_sym_avg] if v is not None]
     composite_v1 = sum(composite_v1_parts) / len(composite_v1_parts) if composite_v1_parts else None
 
@@ -304,42 +305,44 @@ def aggregate(case_scores):
     }
 
 
-def bootstrap_composite_ci(case_scores, n_resamples: int = 500, seed: int = 42):
-    """
-    케이스 단위로 복원추출 재표집 -> 매번 aggregate() 재계산 -> Composite/Task1 F2의 신뢰구간.
-    case 간 상관구조(같은 케이스의 Task1~4 결과가 얽혀있음)를 보존하는 joint bootstrap이라
-    각 지표를 독립적으로 부트스트랩하는 것보다 통계적으로 더 타당하다.
-    """
-    import random
+BOOTSTRAP_METRICS = [
+    ("task1_f2", lambda a: a["task1"]["f2"]),
+    ("task2_hF", lambda a: a["task2"]["hF_avg"]),
+    ("task3_example_f1", lambda a: a["task3"]["example_f1"]),
+    ("task4_asym_timing", lambda a: a["task4"]["timing_score_asymmetric_avg"]),
+    ("composite", lambda a: a["composite_score"]),
+]
 
+
+def bootstrap_metrics(case_scores, n_resamples: int = 150, seed: int = 42):
     if len(case_scores) < 2:
-        return None  # 표본이 너무 작으면 구간 추정이 무의미
+        return None
+    full = aggregate(case_scores)
     rng = random.Random(seed)
     n = len(case_scores)
-    composites, f2s = [], []
+    samples = {name: [] for name, _ in BOOTSTRAP_METRICS}
     for _ in range(n_resamples):
         resample = [case_scores[rng.randrange(n)] for _ in range(n)]
         a = aggregate(resample)
-        if a["composite_score"] is not None:
-            composites.append(a["composite_score"])
-        if a["task1"]["f2"] is not None:
-            f2s.append(a["task1"]["f2"])
+        for name, get in BOOTSTRAP_METRICS:
+            v = get(a)
+            if v is not None:
+                samples[name].append(v)
 
-    def ci(vals):
-        if not vals:
-            return None, None
-        vals = sorted(vals)
-        lo = vals[int(0.025 * len(vals))]
-        hi = vals[min(len(vals) - 1, int(0.975 * len(vals)))]
-        return lo, hi
+    def pct(sorted_vals, q):
+        return sorted_vals[min(len(sorted_vals) - 1, int(q * len(sorted_vals)))]
 
-    comp_lo, comp_hi = ci(composites)
-    f2_lo, f2_hi = ci(f2s)
-    return {
-        "composite_ci95": (comp_lo, comp_hi),
-        "f2_ci95": (f2_lo, f2_hi),
-        "n_resamples": n_resamples,
-    }
+    out = {}
+    for name, get in BOOTSTRAP_METRICS:
+        vals = sorted(samples[name])
+        out[name] = {
+            "point": get(full),
+            "boot_mean": statistics.fmean(vals) if vals else None,
+            "sd": statistics.stdev(vals) if len(vals) > 1 else None,
+            "ci95": (pct(vals, 0.025), pct(vals, 0.975)) if vals else (None, None),
+            "n_valid_resamples": len(vals),
+        }
+    return {"n_resamples": n_resamples, "seed": seed, "metrics": out}
 
 
 def fmt(v, pct=False):
@@ -378,12 +381,20 @@ def render_report(agg, case_scores, ci=None):
     )
     lines.append(f"- **Composite Score(v2) = mean(Task1 F2, Task2 hF, Task3 example-F1, Task4 비대칭 Timing) = {fmt(agg['composite_score'])}**")
     lines.append(f"- Composite Score(v1, 확정판 원본 산식과 동일 — 비교용) = {fmt(agg['composite_score_v1_legacy'])}")
-    if ci:
-        lo, hi = ci["composite_ci95"]
-        f2lo, f2hi = ci["f2_ci95"]
-        lines.append(f"- Composite 95% bootstrap CI ({ci['n_resamples']}회 재표집): [{fmt(lo)}, {fmt(hi)}]")
-        lines.append(f"- Task1 F2 95% bootstrap CI: [{fmt(f2lo)}, {fmt(f2hi)}]")
     lines.append("")
+    if ci:
+        lines.append(
+            f"## Bootstrap (대화 단위 joint bootstrap, {ci['n_resamples']}회 재표집, seed={ci['seed']})\n"
+        )
+        lines.append("| 지표 | point | bootstrap mean | ± s.d. | 95% CI |")
+        lines.append("|---|---|---|---|---|")
+        for name, m in ci["metrics"].items():
+            lo, hi = m["ci95"]
+            lines.append(
+                f"| {name} | {fmt(m['point'])} | {fmt(m['boot_mean'])} | ±{fmt(m['sd'])} | "
+                f"[{fmt(lo)}, {fmt(hi)}] |"
+            )
+        lines.append("")
 
     lines.append("## 보조 진단지표\n")
     d1 = agg["task1_domain"]
@@ -439,6 +450,9 @@ def main():
     parser.add_argument("--answers", required=True)
     parser.add_argument("--out_detail", required=True)
     parser.add_argument("--out_report", required=True)
+    parser.add_argument("--n_bootstrap", type=int, default=150, help="bootstrap 재표집 횟수")
+    parser.add_argument("--seed", type=int, default=42, help="bootstrap 난수 seed")
+    parser.add_argument("--out_summary", default=None, help="집계 지표와 bootstrap 결과를 저장할 JSON 경로")
     args = parser.parse_args()
 
     responses = load_jsonl(args.responses)
@@ -463,7 +477,7 @@ def main():
         case_scores.append(score_case(case_id, resp_list, answers[case_id]))
 
     agg = aggregate(case_scores)
-    ci = bootstrap_composite_ci(case_scores)
+    ci = bootstrap_metrics(case_scores, n_resamples=args.n_bootstrap, seed=args.seed)
 
     out_detail = Path(args.out_detail)
     out_detail.parent.mkdir(parents=True, exist_ok=True)
@@ -478,7 +492,19 @@ def main():
 
     print(f"케이스 상세: {out_detail}")
     print(f"리포트: {out_report}")
+    if args.out_summary:
+        out_summary = Path(args.out_summary)
+        out_summary.parent.mkdir(parents=True, exist_ok=True)
+        out_summary.write_text(
+            json.dumps({"aggregate": agg, "bootstrap": ci}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        print(f"요약 JSON: {out_summary}")
+
     print(f"Composite Score: {agg['composite_score']}")
+    if ci:
+        for name, m in ci["metrics"].items():
+            print(f"  {name}: {fmt(m['point'])} ± {fmt(m['sd'])}")
 
 
 if __name__ == "__main__":
