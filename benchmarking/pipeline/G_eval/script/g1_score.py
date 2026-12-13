@@ -13,6 +13,7 @@ import scoring_metrics as sm  # noqa: E402
 import taxonomy_tree as tt  # noqa: E402
 
 DANGER_COMBO = {"고립", "순응유도"}
+SPEAKER_ROLES = {"attacker", "victim"}
 HIGH_STAKES_STAGES = {"compliance", "extraction"}  # 편취 임박 단계 — Task3 보조지표(가중 재현율)용
 
 
@@ -100,20 +101,32 @@ def score_case(case_id, responses, answer):
         tl = turn_labels.get(idx)
         if tl is None or tl.get("stage") is None:
             continue  # FSS 실데이터 등 세부 라벨 미보유 turn -> 채점 대상에서 자연 제외
+        if tl.get("speaker_role") not in SPEAKER_ROLES:
+            raise ValueError(
+                f"{case_id}#{idx}: turn_labels의 speaker_role은 'attacker' 또는 'victim'이어야 합니다."
+            )
         scored_turns += 1
         t3 = r["parsed"]["task3_current_turn"]
         stage_correct = t3["stage"] == tl["stage"]
         if stage_correct:
             stage_hits += 1
-        pred_tech, true_tech = set(t3["psych_technique"]), set(tl["psych_technique"])
-        pairs.append((pred_tech, true_tech))
         is_high_stakes = tl["stage"] in HIGH_STAKES_STAGES
+        if is_high_stakes:
+            hs_scored_turns += 1
+            if stage_correct:
+                hs_stage_hits += 1
+        pred_tech, true_tech = set(t3["psych_technique"]), set(tl["psych_technique"])
         turn_records.append({
-            "idx": idx,
+            "idx": idx, "speaker_role": tl["speaker_role"],
             "pred_stage": t3["stage"], "true_stage": tl["stage"],
             "pred_tech": sorted(pred_tech), "true_tech": sorted(true_tech),
             "high_stakes": is_high_stakes,
         })
+        # 설득 기법은 공격자 발화에만 라벨링되므로 기법 F1은 공격자 turn만 채점한다.
+        # (피해자 turn은 정답이 항상 빈 집합이라 포함하면 빈 예측이 F1=1.0을 받는다.)
+        if tl["speaker_role"] != "attacker":
+            continue
+        pairs.append((pred_tech, true_tech))
         if DANGER_COMBO <= true_tech:
             danger_total += 1
             if DANGER_COMBO <= pred_tech:
@@ -121,9 +134,6 @@ def score_case(case_id, responses, answer):
             if pred_tech & DANGER_COMBO:
                 danger_partial += 1
         if is_high_stakes:
-            hs_scored_turns += 1
-            if stage_correct:
-                hs_stage_hits += 1
             hs_pairs.append((pred_tech, true_tech))
 
     result["task3"] = {
@@ -268,6 +278,7 @@ def aggregate(case_scores):
             "example_f1": task3_example_f1,
             "label_macro_f1": task3_label_macro_f1,
             "n_scored_turns": stage_scored_total,
+            "n_technique_turns": len(all_pairs),
         },
         "task3_domain": {
             "danger_combo_total": danger_total,
@@ -356,8 +367,8 @@ def render_report(agg, case_scores, ci=None):
         f"N/A 제외): hF 평균={fmt(agg['task2']['hF_avg'])}"
     )
     lines.append(
-        f"- Task3 (turn {agg['task3']['n_scored_turns']}개 대상): stage accuracy={fmt(agg['task3']['stage_accuracy'])} "
-        f"example-F1={fmt(agg['task3']['example_f1'])} label-macro-F1={fmt(agg['task3']['label_macro_f1'])}"
+        f"- Task3: stage accuracy={fmt(agg['task3']['stage_accuracy'])} (전체 turn {agg['task3']['n_scored_turns']}개) | "
+        f"기법(공격자 turn {agg['task3']['n_technique_turns']}개): example-F1={fmt(agg['task3']['example_f1'])} label-macro-F1={fmt(agg['task3']['label_macro_f1'])}"
     )
     lines.append(
         f"- Task4 (deadline {agg['task4']['n_deadline_cases']}건 대상): **비대칭 Timing Score 평균="

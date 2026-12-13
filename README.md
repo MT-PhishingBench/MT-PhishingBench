@@ -72,7 +72,7 @@ model receives only the observed prefix; its previous predictions are not carrie
 |---|---|---|
 | 1. Detection | F₂ at the final checkpoint | All test conversations |
 | 2. Fraud type | Hierarchical F-score at the final checkpoint (a correct ancestor earns partial credit) | Phishing conversations correctly detected at the final checkpoint that have the required annotations |
-| 3. Stage & persuasion | Example-based F₁ for persuasion techniques, averaged over annotated turns | Same as Task 2 |
+| 3. Stage & persuasion | Example-based F₁ for persuasion techniques, averaged over attacker turns | Same as Task 2 |
 | 4. Intervention timing | First intervention scored against the annotated reference window with a pinball-loss–based score (τ = 0.9). Late interventions are penalized more than early ones; a missed intervention scores zero. | Same as Task 2 |
 
 See the [scoring guide](benchmarking/README.md) for full scoring definitions, the input format and the command to score model responses.

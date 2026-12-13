@@ -441,7 +441,7 @@ and previous model predictions. Each checkpoint is evaluated independently.
 |---|---|---|
 | 1. Phishing detection | Phishing or legitimate | F₂ at the final checkpoint |
 | 2. Fraud-type classification | One primary leaf class | Hierarchical F-score with partial credit for correct ancestors |
-| 3. Social-engineering dynamics | Stage of the latest utterance and applicable persuasion techniques | Stage accuracy and example-based F1 for techniques |
+| 3. Social-engineering dynamics | Stage of the latest utterance and applicable persuasion techniques | Stage accuracy and example-based F1 for techniques, averaged over attacker turns |
 | 4. Intervention timing | Whether to intervene at the current turn | Asymmetric timing score based on pinball loss, with a higher penalty for late intervention |
 
 Tasks 2–4 are scored on correctly detected phishing cases with the required annotations.

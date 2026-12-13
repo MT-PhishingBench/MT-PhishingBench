@@ -18,8 +18,10 @@ python3 benchmarking/pipeline/G_eval/script/g1_score.py \
 
 `a4_answer.jsonl` contains one answer per `case_id`. Turn labels and intervention points use the same zero-based indices. For persuasion techniques, use the Korean `name` values from the [technique vocabulary](../knowledge_base/persuasion_techniques.json) in both files.
 
+Each labeled turn requires a `speaker_role`: `"attacker"` (dataset speaker `사기범` / `Fraudster`) or `"victim"` (`피해자` / `Victim`). Persuasion-technique scores are averaged over attacker turns only, because victim turns carry no technique labels. Stage accuracy uses all labeled turns.
+
 ```json
-{"case_id":"example","label":"phishing","fraud_type":{"primary_code":"T1.1.1"},"task2_ood":false,"turn_labels":[{"idx":0,"stage":"contact","psych_technique":["권위"]}],"has_intervention_deadline":true,"intervention_point_idx":0}
+{"case_id":"example","label":"phishing","fraud_type":{"primary_code":"T1.1.1"},"task2_ood":false,"turn_labels":[{"idx":0,"speaker_role":"attacker","stage":"contact","psych_technique":["권위"]}],"has_intervention_deadline":true,"intervention_point_idx":0}
 ```
 
 The scorer writes per-conversation scores to `case_scores.jsonl` and aggregate metrics to `score_report.md`.
