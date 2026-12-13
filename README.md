@@ -100,6 +100,18 @@ docs/                         # METHODOLOGY.md · REFERENCES.md · dataset repor
 [F] Combine the three files per language and retain dialogues with at least four turns
 ```
 
+## License
+- **Code:** MIT License.
+- **Dataset:** CC BY-NC 4.0, for non-commercial fraud detection and defense research only.
+  Use for generating or improving fraud and phishing attacks is prohibited.
+- **Third-party data** keeps its original terms and is not covered by the licenses above:
+  - Nemotron-Personas-Korea (NVIDIA): CC BY 4.0
+  - FSS phishing transcripts: copyright remains with the Financial Supervisory Service
+  - AI Hub consultation dialogues: subject to AI Hub terms of use
+
+
+
+
 ## Ethics
 The release contains text only. Financial consultations have personal information masked.
 FSS recordings are excluded. See [Ethics and Documentation](docs/METHODOLOGY.md#11-ethics-and-documentation).
