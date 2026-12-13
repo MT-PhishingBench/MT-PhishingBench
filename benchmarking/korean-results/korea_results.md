@@ -1,6 +1,6 @@
 ## Evaluation on the Original Korean Corpus
 
-To verify whether our empirical findings generalize across languages, we evaluated the same eight LLMs on the original Korean version of the held-out test split (1,040 conversations; 22,901 checkpoints) using the identical stateless online-prefix protocol and evaluation metrics as in the main paper.
+We evaluated the same eight LLMs on the original Korean version of the held-out test split (1,040 conversations; 22,901 checkpoints) using the identical stateless online-prefix protocol and evaluation metrics as in the main paper.
 
 ### Overall Performance (Korean)
 
