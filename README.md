@@ -88,7 +88,7 @@ data_pipeline/
   generation/                 # design matrix (2,000 cells) · synthesis · label verification · report generation
 prompts/                      # Expert guidance for RQ2
 benchmarking/                 # Scorer for Tasks 1–4
-docs/                         # METHODOLOGY.md · REFERENCES.md · dataset report
+docs/                         # METHODOLOGY.md · REFERENCES.md
 ```
 
 ## Dataset Construction
