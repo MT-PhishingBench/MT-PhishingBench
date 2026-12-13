@@ -136,19 +136,11 @@ def label_based_macro_f1(pairs, label_universe) -> float:
     return sum(f1s) / len(f1s) if f1s else 0.0
 
 
-# ---------------------------------------------------------------------------
-# Task4 — Timing Score / Hit Rate
-# ---------------------------------------------------------------------------
-#
-# v2 변경사항(도메인 전문가 검토, 사용자 승인):
-#   1) intervention_point_idx가 리스트인 케이스(a4_answer.jsonl에 실제 존재, 예: [14,16])를
-#      "모델 선언과 가장 가까운 원소"로 잡던 v1 방식은 예측에 종속적으로 정답을 정하는
-#      측정 타당성 결함(모델이 뭘 답하든 항상 유리하게 정답이 따라옴)이 있었다. v2는
-#      리스트를 "정답이 허용되는 구간[최소,최대]"로 해석 — 그 구간 안이면 오차 0.
-#   2) 대칭 Timing Score를 비대칭(quantile/pinball loss, Koenker & Bassett 1978)으로 교체.
-#      Task1의 FPR/허위경보율이 "근거 없이 너무 이른 개입" 위험을 이미 별도로 벌점 처리하므로,
-#      Task1 TP로 확정된 통화 내에서는 조기개입이 오히려 피해자에게 더 안전하다는 논리로
-#      지연에 훨씬 큰 가중치(τ)를 둔다. 기존 대칭 점수는 `symmetric_timing_score()`로 보존.
+# Task 4 timing score.
+# - Multiple intervention points define an acceptable window [min, max]; errors inside it are zero.
+# - Asymmetric (pinball) loss with tau=0.9: a late alert is penalized ~9x more than an early one,
+#   since a delayed alert can let an irreversible transfer occur, whereas an early alert costs
+#   only user friction. symmetric_timing_score() is also provided for comparison.
 
 def resolve_intervention_window(true_point):
     """intervention_point_idx(int/list/None) -> (lo, hi) 구간. 스칼라면 (idx, idx)."""
