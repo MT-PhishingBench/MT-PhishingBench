@@ -167,8 +167,8 @@ def score_case(case_id, responses, answer):
         task4.update({
             "true_point": true_point,
             "timing_error": terror,
-            "timing_score_asymmetric": asym_score,  # v2 주지표
-            "timing_score_symmetric": sym_score,     # v1 비교용
+            "timing_score_asymmetric": asym_score,  
+            "timing_score_symmetric": sym_score,     
             "hit": sm.hit_rate_flag(terror),
             "complete_miss": declared_idx is None,
         })
@@ -254,7 +254,7 @@ def aggregate(case_scores):
     # v2: Composite = mean(Task1 F2, Task2 hF, Task3 example-F1, Task4 비대칭 Timing Score)
     composite_parts = [v for v in [f2, task2_hF_avg, task3_example_f1, task4_asym_avg] if v is not None]
     composite = sum(composite_parts) / len(composite_parts) if composite_parts else None
-    # v1(비교용): 이전 확정판 산식(F1 + 대칭 Timing Score)
+    
     composite_v1_parts = [v for v in [f1, task2_hF_avg, task3_example_f1, task4_sym_avg] if v is not None]
     composite_v1 = sum(composite_v1_parts) / len(composite_v1_parts) if composite_v1_parts else None
 
@@ -355,7 +355,7 @@ def render_report(agg, case_scores, ci=None):
     lines.append("# MT-PhishingBench 채점 리포트\n")
     lines.append(f"채점 대화 수: {agg['n_cases']}\n")
 
-    lines.append("## 주지표 (v2: Task1=F2, Task4=비대칭 Timing Score)\n")
+    lines.append("## (v2: Task1=F2, Task4=비대칭 Timing Score)\n")
     c = agg["confusion"]
     lines.append(f"- Task1 혼동행렬: TP={c['TP']} FP={c['FP']} TN={c['TN']} FN={c['FN']}")
     lines.append(
